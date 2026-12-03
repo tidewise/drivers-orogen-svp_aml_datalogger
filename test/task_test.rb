@@ -202,7 +202,7 @@ describe OroGen.svp_aml_datalogger.Task do
                 burst_interval: Time.at(0),
                 monitor: :SAMPLES
             },
-            measured_parameters: 1159, # 0x487 (Date, Time, Vbat, Pressure, SV, Depth)
+            configurable_parameters: 135, # 0x087 (Date, Time, Vbat, Depth)
             derived_parameters: 0,
             monitor_parameters: {
                 monitor_format: :COLUMNS,
