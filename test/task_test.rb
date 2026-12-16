@@ -142,8 +142,9 @@ describe OroGen.svp_aml_datalogger.Task do
         @from_device = syskit_create_reader(@task.io_raw_out_port)
     end
 
-    # The number of configuration commands that the driver sends in the configureHook
-    CONFIGURATION_COMMANDS_COUNT = 27
+    # The number of configuration commands that the driver sends in the configureHook,
+    # including the stop measuring call
+    CONFIGURATION_COMMANDS_COUNT = 28
 
     def configure_datalogger_task
         # Reply with the prompt for each configuration command sent by the driver
